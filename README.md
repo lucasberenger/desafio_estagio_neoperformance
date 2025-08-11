@@ -27,7 +27,7 @@ Diagrama
 
 ### Tarefa 3 - Limpeza de Dados
 
-A resolução dessa tarefa está dentro da pasta "limpeza_dados". O arquivo main.py faz o tratamento dos dados e os salva em um arquivo Excel.
+A resolução dessa tarefa está dentro da pasta "limpeza_dados". O arquivo main.py faz o tratamento dos dados e os salva em um arquivo Excel. Para obter a análise dos dados e as respostas das perguntas, o arquivo analise.py gera os dados no terminal.
 
 1. Quais os 5 melhores produtos em termos de faturamento (Receita) - por mês?
 R: Os 5 melhores produtos são: Celular, Disco, Xadrez, Bota e Mochila.
@@ -46,5 +46,6 @@ R: Os produtos Bicicleta, Tênis, Óculos, Rádio, Clips e Caderno são os top 5
 
 - ChatGPT para análise auxílio de conceitos, ferramentas e revisão de código. 
 - Documentação Python
-- Documentação Pandas
-- Documentação yfinance (lib para pegar dados do Yahoo Finance)
+- Pandas
+- yfinance (lib para pegar dados do Yahoo Finance)
+- RapidFuzz
